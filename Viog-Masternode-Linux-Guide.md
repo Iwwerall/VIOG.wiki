@@ -3,7 +3,7 @@ Linux Masternode Guide
 BEFORE YOU BEGIN, YOU WILL NEED:
 
 
--	1,000 VIOG
+-	1000 VIOG
 
 -	a running Linux Machine ( preferably Ubuntu 16.10 x64)
 
