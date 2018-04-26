@@ -24,6 +24,7 @@ Login to your Linux VPS with Putty as shown in the picture:
 [url=http://zupimages.net/viewer.php?id=18/17/9onp.jpg][img]https://zupimages.net/up/18/17/9onp.jpg[/img][/url]
 https://zupimages.net/up/18/17/9onp.jpg
 http://zupimages.net/viewer.php?id=18/17/9onp.jpg
+<a href="http://zupimages.net/viewer.php?id=18/17/9onp.jpg"><img src="https://zupimages.net/up/18/17/9onp.jpg" alt="" /></a>
 
 
 
@@ -37,6 +38,7 @@ Put in the credentials that you used to create your machine:
 http://zupimages.net/viewer.php?id=18/17/m1yg.jpg
 https://zupimages.net/up/18/17/m1yg.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/m1yg.jpg][img]https://zupimages.net/up/18/17/m1yg.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/m1yg.jpg"><img src="https://zupimages.net/up/18/17/m1yg.jpg" alt="" /></a>
 
 
 
@@ -87,6 +89,7 @@ You should see a screen as shown below:
 http://zupimages.net/viewer.php?id=18/17/yegy.jpg
 https://zupimages.net/up/18/17/yegy.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/yegy.jpg][img]https://zupimages.net/up/18/17/yegy.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/yegy.jpg"><img src="https://zupimages.net/up/18/17/yegy.jpg" alt="" /></a>
 
 
 
@@ -107,6 +110,7 @@ the output should be something like the screenshot below:
 http://zupimages.net/viewer.php?id=18/17/ji6j.jpg
 https://zupimages.net/up/18/17/ji6j.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/ji6j.jpg][img]https://zupimages.net/up/18/17/ji6j.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/ji6j.jpg"><img src="https://zupimages.net/up/18/17/ji6j.jpg" alt="" /></a>
 
 
 
@@ -129,6 +133,7 @@ The output should be like the screenshot below:
 http://zupimages.net/viewer.php?id=18/17/3kh2.jpg
 https://zupimages.net/up/18/17/3kh2.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/3kh2.jpg][img]https://zupimages.net/up/18/17/3kh2.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/3kh2.jpg"><img src="https://zupimages.net/up/18/17/3kh2.jpg" alt="" /></a>
 
 
 
@@ -144,6 +149,7 @@ If it is ready the output should be as shown in the screenshot below:
 http://zupimages.net/viewer.php?id=18/17/qw5x.jpg
 https://zupimages.net/up/18/17/qw5x.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/qw5x.jpg][img]https://zupimages.net/up/18/17/qw5x.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/qw5x.jpg"><img src="https://zupimages.net/up/18/17/qw5x.jpg" alt="" /></a>
 
 
 Enter the following command:
@@ -158,6 +164,7 @@ The output should be something like the screen below:
 http://zupimages.net/viewer.php?id=18/17/hnvb.jpg
 https://zupimages.net/up/18/17/hnvb.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/hnvb.jpg][img]https://zupimages.net/up/18/17/hnvb.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/hnvb.jpg"><img src="https://zupimages.net/up/18/17/hnvb.jpg" alt="" /></a>
 
 
 
@@ -175,6 +182,7 @@ The output should be about the same as the screenshot below:
 http://zupimages.net/viewer.php?id=18/17/lslk.jpg
 https://zupimages.net/up/18/17/lslk.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/lslk.jpg][img]https://zupimages.net/up/18/17/lslk.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/lslk.jpg"><img src="https://zupimages.net/up/18/17/lslk.jpg" alt="" /></a>
 
 
 
@@ -190,6 +198,7 @@ The output should be the same as shown in the screenshot:
 http://zupimages.net/viewer.php?id=18/17/rr2k.jpg
 https://zupimages.net/up/18/17/rr2k.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/rr2k.jpg][img]https://zupimages.net/up/18/17/rr2k.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/rr2k.jpg"><img src="https://zupimages.net/up/18/17/rr2k.jpg" alt="" /></a>
 
  
 Now we can edit the masternode file you can do this by entering the next command:
@@ -241,6 +250,7 @@ You will get back to the shell screen as shown below in the screenshot:
 http://zupimages.net/viewer.php?id=18/17/l9s1.jpg
 https://zupimages.net/up/18/17/l9s1.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/l9s1.jpg][img]https://zupimages.net/up/18/17/l9s1.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/l9s1.jpg"><img src="https://zupimages.net/up/18/17/l9s1.jpg" alt="" /></a>
 
 
 
@@ -286,6 +296,7 @@ Now we wait about 30-60minutes until the network has 15 confirmations. You can a
 http://zupimages.net/viewer.php?id=18/17/58fs.jpg
 https://zupimages.net/up/18/17/58fs.jpg
 [url=http://zupimages.net/viewer.php?id=18/17/58fs.jpg][img]https://zupimages.net/up/18/17/58fs.jpg[/img][/url]
+<a href="http://zupimages.net/viewer.php?id=18/17/58fs.jpg"><img src="https://zupimages.net/up/18/17/58fs.jpg" alt="" /></a>
 
 
 
