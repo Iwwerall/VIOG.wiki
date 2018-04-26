@@ -42,7 +42,7 @@ http://www.viog.org/images/logo.png
 * Superior Transaction Anonymity Using PrivateSend
 * Original premine: 2% (Premine was mined by the original dev, nobody from the community has any of those)
 
-
+<a href="http://zupimages.net/viewer.php?id=18/17/924a.jpg"><img src="https://zupimages.net/up/18/17/924a.jpg" alt="" /></a>
 
 If you decide to say thank you you are welcome... my Viog address is: XiWc7dLHgYMEXL4VdeynqcJwvtU1Am75iV
 
