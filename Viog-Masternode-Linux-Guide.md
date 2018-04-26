@@ -101,7 +101,7 @@ wget https://github.com/Iwwerall/VIOG/releases/tag/v0.13.0.1
 
 remember we installed some prerequisites, if they are done correctly the next command wil work without error:
 
-unzip viog-linux-0_12_1_1.zip
+unzip viog-linux-0_13_0_1.zip
 
 the output should be something like the screenshot below:
 
@@ -118,7 +118,7 @@ https://zupimages.net/up/18/17/ji6j.jpg
 
 We can delete the zip file by typing the command:
 
-rm -rf viog-linux-0_13_1_1.zip
+rm -rf viog-linux-0_13_0_1.zip
  
 Please enter the commands below as shown. I`ll explain the function of the commands as we proceed.
 
