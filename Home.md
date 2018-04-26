@@ -1,12 +1,12 @@
 Welcome to the VIOG with Vioger's community 😄 
 
-[# Viog wallet] (https://github.com/Iwwerall/VIOG/releases/tag/v0.13.0.1)
-[# Viog Masternode Windows Guide] (https://github.com/Iwwerall/VIOG/wiki/Viog-Masternode-Windows-Guide)
-[# Viog Masternode Linux Guide] (https://github.com/Iwwerall/VIOG/wiki/Viog-Masternode-Linux-Guide)
-[## Viog Pool] (https://github.com/Iwwerall/VIOG/wiki/Viog-Pool)
-[## Viog statistics] (https://github.com/Iwwerall/VIOG/wiki/Viog-statistics)
-[## Viog exchanges] (https://github.com/Iwwerall/VIOG/wiki/Viog-exchanges)
-[### Viog contact](https://github.com/Iwwerall/VIOG/wiki/Viog-contact)
+* [# Viog wallet] (https://github.com/Iwwerall/VIOG/releases/tag/v0.13.0.1)
+* [# Viog Masternode Windows Guide] (https://github.com/Iwwerall/VIOG/wiki/Viog-Masternode-Windows-Guide)
+* [# Viog Masternode Linux Guide] (https://github.com/Iwwerall/VIOG/wiki/Viog-Masternode-Linux-Guide)
+* [## Viog Pool] (https://github.com/Iwwerall/VIOG/wiki/Viog-Pool)
+* [## Viog statistics] (https://github.com/Iwwerall/VIOG/wiki/Viog-statistics)
+* [## Viog exchanges] (https://github.com/Iwwerall/VIOG/wiki/Viog-exchanges)
+* [### Viog contact](https://github.com/Iwwerall/VIOG/wiki/Viog-contact)
 
 
 **The story behind our take over**
@@ -28,19 +28,19 @@ http://www.viog.org/images/logo.png
 
 **VIOG Specifications**
 
-Maximum supply: 22,000,000 VIOG
-Algorithm: NeoScrypt
-Type: PoW/Masternodes
-Address prefix: x
-Block time: 150 seconds
-Block Reward: 5 VIOG, decreasing 12% every 210240 blocks
-Reward Distribution: 50% Miner, 50% Masternodes
-InstantSend confirmation: approx. 5 seconds
-Collateral for a Masternode: 1000 VIOG
-Current rewards for a Masternode: 2.5 VIOG every 7 hours approx.
-Superior Difficulty Retargeting Using Dark Gravity Wave
-Superior Transaction Anonymity Using PrivateSend
-Original premine: 2% (Premine was mined by the original dev, nobody from the community has any of those)
+* Maximum supply: 22,000,000 VIOG
+* Algorithm: NeoScrypt
+* Type: PoW/Masternodes
+* Address prefix: x
+* Block time: 150 seconds
+* Block Reward: 5 VIOG, decreasing 12% every 210240 blocks
+* Reward Distribution: 50% Miner, 50% Masternodes
+* InstantSend confirmation: approx. 5 seconds
+* Collateral for a Masternode: 1000 VIOG
+* Current rewards for a Masternode: 2.5 VIOG every 7 hours approx.
+* Superior Difficulty Retargeting Using Dark Gravity Wave
+* Superior Transaction Anonymity Using PrivateSend
+* Original premine: 2% (Premine was mined by the original dev, nobody from the community has any of those)
 
 
 
