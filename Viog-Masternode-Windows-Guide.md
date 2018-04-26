@@ -2,11 +2,11 @@ This guide is for a single masternode for Windows.
 
 Basic requirements:
 
-1000 VIOG. (Get It From Coinsmarkets, keep one thing in mind, there are 9 numbers on the coin markets)
-Windows VPS (Zap hosting
+1000 VIOG. 
+
 So this is our process:
 
-Download the Windows VIOG Portfolio.
+Download the last Windows VIOG wallet.
 
 https://github.com/Iwwerall/VIOG/releases/tag/v0.13.0.1
 
