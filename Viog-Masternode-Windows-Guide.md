@@ -8,7 +8,7 @@ So this is our process:
 
 Download the last Windows VIOG wallet.
 
-https://github.com/Iwwerall/VIOG/releases/tag/v0.13.0.1
+https://github.com/ViogCommunity/VIOG/releases/tag/v0.14.0.0
 
 Open the tools and go to Debug Console, type "masternode genkey"
 
